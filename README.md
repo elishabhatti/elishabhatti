@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="380">
-  
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=ELISHA%20BHATTI&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20Video%20Infra%20%7C%20Systems%20Thinker&descAlignY=60&descSize=18" width="100%" />
 
-# Greetings, wanderer! I'm ELISHA! 🔥
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2ECC71&center=true&vCenter=true&width=720&lines=I+build+what+quietly+can't+be+allowed+to+break;Chunked+uploads+%E2%86%92+HLS+%E2%86%92+CDN;Hypothesis-first+debugging%2C+not+trial-and-error;Self-taught.+Comprehension+over+memorization." alt="typing" /></a>
 
-<br>
+<br><br>
 
 <a href="https://github.com/elishabhatti"><img src="https://img.shields.io/badge/GITHUB-2ECC71?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>
 <a href="#"><img src="https://img.shields.io/badge/LINKEDIN-00D4FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
@@ -14,87 +12,92 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/FULL--STACK-8E2DE2?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/MERN-2ECC71?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/VIDEO_INFRA-00D4FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/SELF--TAUGHT-FF0080?style=for-the-badge&labelColor=0D1117" />
-
-<br><br>
-
 <img src="https://komarev.com/ghpvc/?username=elishabhatti&style=for-the-badge&color=2ECC71&labelColor=0D1117" />
+<img src="https://img.shields.io/github/followers/elishabhatti?style=for-the-badge&color=00D4FF&labelColor=0D1117" />
 
 </div>
 
 <br>
 
-## 👻 A little about me...
+## 👻 Who I am
 
-<table>
-<tr>
-<td width="60%" valign="top">
+I'm a full-stack engineer who works on the parts of a product that **can't be allowed to break**: video pipelines, real-time feeds, ranking systems, admin infrastructure.
 
-I'm a full-stack engineer who builds the parts of a product that quietly can't be allowed to break — **video pipelines, real-time feeds, ranking systems, admin infrastructure.**
+Self-taught from the ground up. I learn **how things actually work** (the problem, why the next version was invented, what problem *that* one has) instead of memorizing tutorials.
 
-Self-taught from the ground up. Comprehension over memorization, building over tutorials, one thing mastered at a time instead of five things half-learned.
-
-</td>
-<td width="40%" valign="top">
-
+```ts
+const elisha = {
+  base: "Karachi, Pakistan",
+  stack: ["MERN", "TypeScript", "PostgreSQL", "Prisma", "Azure"],
+  superpower: "going deep until the abstraction stops being magic",
+  debugging: "hypothesis-first",
+  mood: "locked in",
+  hiredBy: "GitHub activity, not a job application",
+};
 ```
-uptime:      still building
-mood:        locked in
-debug mode:  hypothesis-first
-```
-
-</td>
-</tr>
-</table>
 
 <br>
 
 ## ⚡ What I build
 
-<img src="https://img.shields.io/badge/🎥_VIDEO_PIPELINES-2ECC71?style=for-the-badge&labelColor=0D1117" /> chunked uploads · HLS streaming · Azure Blob Storage
-
-<img src="https://img.shields.io/badge/📊_ANALYTICS_SYSTEMS-00D4FF?style=for-the-badge&labelColor=0D1117" /> KPI dashboards · engagement tracking
-
-<img src="https://img.shields.io/badge/🌐_SOCIAL_INFRA-8E2DE2?style=for-the-badge&labelColor=0D1117" /> threaded discussions · voting · live feeds
-
-<img src="https://img.shields.io/badge/📈_RANKING_ALGOS-FF0080?style=for-the-badge&labelColor=0D1117" /> weighted trending with time decay
-
-<img src="https://img.shields.io/badge/🛡️_ADMIN_TOOLING-FFB800?style=for-the-badge&labelColor=0D1117&logoColor=black" /> verification workflows · RBAC
+| | System | Under the hood |
+|---|---|---|
+| 🎥 | **Video pipelines** | Chunked uploads · HLS adaptive streaming · Azure Blob Storage · Cloudinary |
+| 📊 | **Analytics systems** | KPI dashboards · engagement tracking |
+| 🌐 | **Social infrastructure** | Threaded discussions · voting · live feeds |
+| 📈 | **Ranking algorithms** | Weighted trending with time decay |
+| 🛡️ | **Admin tooling** | Verification workflows · RBAC |
 
 <br>
 
-## 🧬 Currently sharpening
+## 🎬 How a video travels through my pipeline
 
-<img src="https://img.shields.io/badge/SYSTEM_DESIGN-2ECC71?style=flat-square&labelColor=0D1117" /> `████████████████░░░░` building before trusting prod
-
-<img src="https://img.shields.io/badge/DEBUGGING-00D4FF?style=flat-square&labelColor=0D1117" /> `████████████░░░░░░░░` hypothesis-first, not trial-error
-
-<img src="https://img.shields.io/badge/BACKEND_DEPTH-8E2DE2?style=flat-square&labelColor=0D1117" /> `██████████████░░░░░░` Node · Prisma · PostgreSQL
-
-<img src="https://img.shields.io/badge/FRONTEND_INTERNALS-FF0080?style=flat-square&labelColor=0D1117" /> `██████████░░░░░░░░░░` React at scale
-
-<br>
-
-## 🥋 Off the clock
-
-<img src="https://img.shields.io/badge/KICKS-FF0080?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/BO_STAFF-8E2DE2?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/NUNCHUCKS-00D4FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/CALISTHENICS-2ECC71?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/DC_ANIMATED_LORE-FFD700?style=for-the-badge&labelColor=0D1117&logoColor=black" />
-
-deep in the Damian Wayne arc right now.
+```mermaid
+flowchart LR
+    A[Client] -->|chunked upload| B[API]
+    B --> C[(Azure Blob)]
+    C --> D[HLS segments + playlist]
+    D --> E[CDN]
+    E -->|adaptive bitrate| F[Player]
+    B --> G[(DB: metadata + engagement)]
+    G --> H[Ranking: weighted score + time decay]
+    H --> I[Trending feed]
+```
 
 <br>
 
-## 🛠️ Stack
+## 🧰 Arsenal
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgresql,prisma,js,ts,azure,docker,git,figma&theme=dark" />
-</p>
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma&theme=dark" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,prisma&theme=dark" />
+
+**Cloud & Tooling**
+
+<img src="https://skillicons.dev/icons?i=azure,docker,git,github,postman,vscode&theme=dark" />
+
+<br>
+
+## 🧬 Currently going deep on
+
+- 🏗️ **System design**: building the thing before trusting it in prod
+- ⚙️ **JavaScript internals**: event loop, closures, what the engine really does
+- 🌐 **Networking fundamentals**: HTTP/1 → HTTP/2 → HTTP/3, HTTPS, DNS, hosting
+- 🗄️ **Backend depth**: Node · Prisma · PostgreSQL
+- 🐛 **Debugging**: form a hypothesis, then prove or kill it
+
+<br>
+
+## 🚀 Featured project
+
+### 🛰️ Orbit
+> *One line on what it does and who it's for goes here.*
+
+`Node` · `Cloudinary` · `HLS` · `...add the real stack`
 
 <br>
 
@@ -107,7 +110,11 @@ deep in the Damian Wayne arc right now.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=elishabhatti&theme=radical&hide_border=true&background=0D1117&ring=FF0080&fire=00D4FF&currStreakLabel=2ECC71" />
 
-<br><br>
+<br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=elishabhatti&theme=radical&no-frame=true&no-bg=true&column=7" />
+
+<br>
 
 <img src="https://raw.githubusercontent.com/elishabhatti/elishabhatti/output/github-snake-dark.svg" alt="snake animation" />
 
@@ -115,8 +122,22 @@ deep in the Damian Wayne arc right now.
 
 <br>
 
+## 🥋 Off the clock
+
+![Kicks](https://img.shields.io/badge/KICKS-FF0080?style=for-the-badge&labelColor=0D1117)
+![Bo Staff](https://img.shields.io/badge/BO_STAFF-8E2DE2?style=for-the-badge&labelColor=0D1117)
+![Nunchucks](https://img.shields.io/badge/NUNCHUCKS-00D4FF?style=for-the-badge&labelColor=0D1117)
+![Calisthenics](https://img.shields.io/badge/CALISTHENICS-2ECC71?style=for-the-badge&labelColor=0D1117)
+![DC Lore](https://img.shields.io/badge/DC_ANIMATED_LORE-FFD700?style=for-the-badge&labelColor=0D1117&logoColor=black)
+
+Deep in the Damian Wayne arc right now.
+
+<br>
+
 <div align="center">
 
 <i>"Got noticed for my GitHub activity, not a job application.<br>Still building like that's the baseline, not the exception."</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
 
 </div>

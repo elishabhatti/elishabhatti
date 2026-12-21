@@ -6,7 +6,7 @@
 
 # Greetings, wanderer! I'm ELISHA! 🔥
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=2ECC71&center=true&vCenter=true&width=640&lines=Full-stack+engineer;Self-taught.+Comprehension+over+memorization.;Building+the+parts+that+can't+be+allowed+to+break" alt="typing" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=2ECC71&center=true&vCenter=true&width=640&lines=Full-stack+engineer;Now+learning+AI+engineering;Self-taught.+Comprehension+over+memorization.;Building+the+parts+that+can't+be+allowed+to+break" alt="typing" /></a>
 
 <br><br>
 
@@ -22,12 +22,26 @@
 
 I build the parts of a product that quietly can't be allowed to break: **video pipelines, real-time feeds, ranking systems, admin infrastructure.**
 
-Self-taught. Comprehension over memorization, building over tutorials, one thing mastered at a time instead of five half-learned.
+Self-taught. Comprehension over memorization, building over tutorials.
+
+**Open to full-stack roles.**
 
 ```
 debug mode:  hypothesis-first
 mood:        locked in
 ```
+
+<br>
+
+## 🚀 Orbit (my own project)
+
+A video platform where I put system design into practice:
+
+- **Events:** Kafka view events with view-counter and trending consumers
+- **Real time:** Socket.IO notifications with Redis pub/sub
+- **Scaling:** Nginx load balancing and rate limiting
+- **Data:** MySQL read replica with primary fallback, Redis caching
+- **Background jobs:** BullMQ workers
 
 <br>
 
@@ -47,13 +61,13 @@ mood:        locked in
 
 ## 🧬 Sharpening
 
-**System design** · **JavaScript internals** · **Backend depth** (Node, Prisma, PostgreSQL)
+**AI engineering** (Python, RAG) · **System design** · **JavaScript internals** · **Backend depth** (Node, Prisma, databases)
 
 <br>
 
 ## 🛠️ Stack
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgresql,prisma,js,ts,azure,docker,git,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,postgresql,prisma,redis,kafka,nginx,js,ts,azure,docker,git,figma&theme=dark" />
 
 <br>
 
